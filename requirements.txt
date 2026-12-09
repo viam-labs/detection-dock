@@ -1,2 +1,2 @@
-viam-sdk~=0.85.2
+viam-sdk~=0.86.0
 action_api @ git+https://github.com/viam-labs/action-api.git@main
